@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-Engineering student<br>lifelong learner <br>building skills, projects, and a strong tech foundation.<br>Learning fullstack decelopment 
+Engineering student<br>lifelong learner <br>building skills, projects, and a strong tech foundation.<br>Learning fullstack development
 
 
 ## 🌐 Socials:
